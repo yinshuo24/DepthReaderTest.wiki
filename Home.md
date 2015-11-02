@@ -11,3 +11,6 @@ third party's library https://github.com/eugeneware/jpeg-js<br>
 It decodes a jpeg file. It receives a Uint8Array containing jpeg data and returns a Uint8Array that is decoede. I changed it a little so that it can run on browser
 #####utils.js
 extract the rgba of a specific pixel using two methods. register the mouse move event listener.
+
+##Things to improve
+the second method can only deal with jpeg format. the demo.html won't work if the depth or reference image is in png format.
